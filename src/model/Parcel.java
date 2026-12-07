@@ -1,4 +1,4 @@
-class Parcel {
+public class Parcel {
     final int id;
     final int weightKg;
     final int zone, bay, slot;
