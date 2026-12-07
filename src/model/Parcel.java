@@ -12,10 +12,10 @@ public class Parcel {
 
         this.id = id;
         this.weightKg = weightKg;
-        thi.status = ParcelStatus.STORAGE;
+        this.status = ParcelStatus.STORAGE;
     }
-    public int getItd() {
-        returrn id;
+    public int getId() {
+        return id;
     }
     public int getWeightKg() {
         return weightKg;
@@ -30,7 +30,7 @@ public class Parcel {
         this.status = status;
     }
     public void setAssignedVehicle(Vehicle assignedVehicle) {
-        this.assignedVehicle = vehicle;
+        this.assignedVehicle = assignedVehicle;
     }
     @Override
     public String toString() {
