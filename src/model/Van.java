@@ -1,23 +1,13 @@
-public abstract class Vehicle {
-    protected String vehicleId;
-    protected int currentLoad;
+//sayup tu ang previous Vehicle.java instead of Van.java 
 
-    public Vehicle(String vehicleId) {
-        this.vehicleId = vehicleId;
-        this.currentLoad = 0;
+public class Van extends Vehicle {
+
+    public Van(int vehicleId) {
+        super(vehicleId);
     }
 
-    public abstract int getCapacity();
-
-    public String getVehicleId() {
-        return vehicleId;
-    }
-
-    public int getCurrentLoad() {
-        return currentLoad;
-    }
-
-    public boolean canAccept(int weight) {
-        return currentLoad + weight <= getCapacity();
+    @Override
+    public int getCapacity() {
+        return 100;
     }
 }
