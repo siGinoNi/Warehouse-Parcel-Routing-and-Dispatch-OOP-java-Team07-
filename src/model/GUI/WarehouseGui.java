@@ -58,7 +58,15 @@ public class WarehouseGui extends JFrame{
     bottom.add(buttons, BorderLayout.SOUTH);
 
     add(bottom,BorderLayout.SOUTH);
-    startButton.addActionListener()
+    
+    startButton.addActionListener(e->startDispatchers());
+    cancelButton.addActionListener(e->stopDispatchers());
+    summaryButton.addActionListener(e->showSummary());
+
+    refreshDisplay();
+
+    setLocationRelativeTo(null);
+    setVisible(true);
     
   }
 }
