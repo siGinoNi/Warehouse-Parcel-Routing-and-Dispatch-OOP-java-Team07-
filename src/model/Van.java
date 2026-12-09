@@ -1,9 +1,9 @@
-//sayup tu ang previous Vehicle.java instead of Van.java 
+
 
 public class Van extends Vehicle {
 
-    public Van(int vehicleId) {
-        super(vehicleId);
+    public Van(String id) {
+        super(id);
     }
 
     @Override
