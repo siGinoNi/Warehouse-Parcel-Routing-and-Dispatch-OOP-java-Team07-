@@ -1,4 +1,4 @@
-package Exception;
+package Exception; // Warehouse
 public class InvalidParcelException
         extends RuntimeException {
 
