@@ -1,5 +1,7 @@
 package model.GUI;
+
 import java.util.ArrayList;
+import model.Parcel;
 
 public class Warehouse {
     private final Parcel[][][] storage = new Parcel[3][2][4];
