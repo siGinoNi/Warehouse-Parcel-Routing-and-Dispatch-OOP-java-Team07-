@@ -1,4 +1,4 @@
-package Exception;
+package Exception;//GINO
 public class InvalidParcelException
         extends RuntimeException {
 
