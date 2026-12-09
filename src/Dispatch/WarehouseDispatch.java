@@ -1,5 +1,6 @@
 package Dispatch;
 
+import model.GUI.WareHouse;
 import model.*;
 import Exception.*;
 import java.util.ArrayList;
