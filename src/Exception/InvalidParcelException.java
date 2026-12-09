@@ -1,3 +1,4 @@
+package Exception;
 public class InvalidParcelException
         extends RuntimeException {
 
